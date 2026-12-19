@@ -1,3 +1,12 @@
+**2026.12.19 LiberSci for MacOS v1.0.0版本更新：**
+
+立即下载LiberSci for Mac v1.0.0
+
+**更新功能：**
+
+MacOS apple silicon版本已上架。
+
+
 
 **2026.11.24 LiberSci for Windows v1.1.0版本更新：**
 
