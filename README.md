@@ -1,6 +1,6 @@
 **2026.12.19 LiberSci for MacOS v1.0.0版本更新：**
 
-立即下载LiberSci for Mac v1.0.0
+[立即下载LiberSci for MacOS v1.0.0](https://github.com/CakeGeng/LiberSci/releases/download/mac_1.0.0/LiberSci_for_MacOS-1.0.0-arm64.dmg)
 
 **更新功能：**
 
