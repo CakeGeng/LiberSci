@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>LiberSci</title>
+        <sparkle:bundleIdentifier>cn.libersci.research.mac.dev</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Sun, 20 Dec 2026 01:48:57 +0800</pubDate>
+            <link>https://github.com/CakeGeng/LiberSci/releases/tag/mac_1.0.0</link>
+            <sparkle:version>10000</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[LiberSci for Mac v1.0.0
+]]></description>
+            <enclosure url="https://github.com/CakeGeng/LiberSci/releases/download/mac_1.0.0/LiberSci_for_MacOS-1.0.0-arm64.zip" length="407301354" type="application/octet-stream" sparkle:edSignature="yf2DV0A7V5MDQTC5KLgXUL9HCOaT1738JjHaJyhYPuDAcr+TjfF8lSvSEgC2qmWGgzDYq0p92N5hkaLOc6hxAw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HEFPwIONNvxj2ZwIOvQpAWeaO3pLgWC7ugYowRLL7Xg6W1MmwKoZtyzqNewj3/SELCpfuC7Q4fFjMic9mLTGDw==
+length: 1422
+-->
